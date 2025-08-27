@@ -4,7 +4,7 @@
             <div class="login-left">
                 <div class="login-content">
                     <div class="logo-section">
-                        <img src="/assets/images/resources/Vitales_logo.png" alt="Vitales Logo" class="logo">
+                        <img src="~/assets/images/Vitales_photos/Vitales_logo.png" alt="Vitales Logo" class="logo">
                         <h1>Vitales Dashboard</h1>
                         <p>CMS & AI Email Marketing Platform</p>
                     </div>
